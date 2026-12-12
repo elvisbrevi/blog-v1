@@ -1,6 +1,6 @@
 ---
 title: Side Projects
-description: Personal projects I've built outside of work: BreviKey, a secrets vault for AI agents, Kuroko, a Microsoft Teams assistant, a handwriting app for kids and more.
+description: Personal projects I've built outside of work, including BreviKey, a secrets vault for AI agents, Kuroko, a Microsoft Teams assistant, and a handwriting app for kids.
 ---
 
 # Side Projects
