@@ -1,6 +1,6 @@
 ---
 title: Side Projects
-description: Personal projects I've built outside of work, including BreviKey, a secrets vault for AI agents, Kuroko, a Microsoft Teams assistant, and a handwriting app for kids.
+description: Personal projects I've built outside of work, including BreviKey, a secrets vault for AI agents, BreviTeams, Microsoft Teams for AI agents, Kuroko, a Microsoft Teams assistant, and a handwriting app for kids.
 ---
 
 # Side Projects
@@ -10,6 +10,10 @@ A collection of personal projects I've built outside of work.
 ## [BreviKey](https://brevikey.elvisbrevi.cl/)
 
 Your secrets, for your AI agents: an encrypted vault on your own server that stores API keys, tokens, passwords and environment variables, and lets your agents use them from any machine through an MCP server. Nothing to install on remote machines and no more pasting keys into a chat. It started as the feature I used most in Kuroko and agent-workflow (below), turned into its own app. Written in Rust, with a CLI, a desktop GUI and the MCP server, published on crates.io.
+
+## [BreviTeams](https://breviteams.elvisbrevi.cl/)
+
+Microsoft Teams, for your AI agents: your agents read, search and send Teams messages as you, from Claude, ChatGPT or any MCP client, only when you ask. Messages go out as styled cards, raw HTML or any Adaptive Card, with mentions, inline images, quotes and attachments. It runs on your own server with your own Entra app and offers only the tools that app's permissions allow, so nothing gets installed on remote machines and no third party sits between you and Microsoft. Like BreviKey, it grew out of Kuroko (below), keeping only its Teams reading and sending. Written in Rust, with a CLI and the MCP server.
 
 ## [Kuroko](https://github.com/elvisbrevi/kuroko)
 
