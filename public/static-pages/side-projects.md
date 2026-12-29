@@ -1,6 +1,6 @@
 ---
 title: Side Projects
-description: Personal projects I've built outside of work, including BreviKey, a secrets vault for AI agents, BreviTeams, Microsoft Teams for AI agents, Kuroko, a Microsoft Teams assistant, and a handwriting app for kids.
+description: Personal projects I've built outside of work, including BreviKey, a secrets vault for AI agents, BreviTeams, Microsoft Teams for AI agents, Kuroko, a Microsoft Teams assistant, Boceto, a sketchbook for your phone, Sprite Baker, a 3D to 2D sprite sheet tool, and a handwriting app for kids.
 ---
 
 # Side Projects
@@ -26,6 +26,14 @@ Reusable AI agent skills and a CLI, `lz`, for planning and delivering software w
 ## [vidcapture](https://vidcapture.elvisbrevi.cl/)
 
 A Rust CLI that records your macOS screen and audio without leaving the terminal — no GUI, no project files, no export dialog. Stop a capture with one keypress or on a timer, split long sessions into independently playable segments, then pull a millisecond-precise range out of the result and burn in timed text labels, all from the same prompt. Shells out to ffmpeg and published on crates.io.
+
+## [Boceto](https://boceto.elvisbrevi.cl/)
+
+A sketchbook for your phone: eight brushes with stylus pressure, layers with blend modes, lasso, fill and symmetry, plus a few editable shapes for quick diagrams. Two fingers move, zoom and rotate the canvas, and a two-finger tap undoes. It installs from the browser, works offline and keeps your drawings on your device, with no account. Built with TypeScript and Canvas 2D, with the [source on GitHub](https://github.com/elvisbrevi/boceto-app).
+
+## [Sprite Baker](https://github.com/elvisbrevi/sprite-baker)
+
+Turns 3D animations into 2D sprite sheets and GIFs, picking the key poses for you. A desktop editor lets you play the animation, review every pose and check transparency before exporting, and a Blender-powered CLI lets AI agents do the same work from the terminal. Written in Rust with GPUI.
 
 ## [¡A escribir!](https://escribir.elvisbrevi.cl/)
 
